@@ -1,5 +1,6 @@
 # 181591_sistemasERP
 
+```mermaid
 ---
 config:
   layout: elk
@@ -176,3 +177,4 @@ flowchart LR
     class BOM,MRP,Sourcing,ProductionOrder,IssueToProduction,ReceiptFromProduction,ProductionReporting production
     class COA,GLA,GLAD,CostAccounting,InventoryAudit,JournalEntries,FinancialPostings,APARHub,CashMgmt,Reconciliation,FinancialReporting finance
     class AccountBalances reporting
+```
